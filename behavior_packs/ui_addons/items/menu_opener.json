@@ -8,7 +8,9 @@
       }
     },
     "components": {
-      "minecraft:icon": "compass",
+      "minecraft:icon": {
+        "texture": "compass"
+      },
       "minecraft:display_name": {
         "value": "§b§lAbridor de Menú"
       },

@@ -15,11 +15,15 @@ Incluye dos cosas:
 
 ## 🎮 Cómo se usa en el juego
 
-Al entrar al mundo recibes el objeto **Abridor de Menú**. Puedes abrir la UI de
-dos formas:
+Al entrar al mundo recibes el objeto **Abridor de Menú** (una brújula si tu
+versión no admite objetos personalizados). Puedes abrir la UI de varias formas:
 
 - **Usa el objeto** "Abridor de Menú" (clic derecho / mantener pulsado).
-- **Escribe en el chat**: `.menu`, `.ui` o `!menu`.
+- **Comando**: `/scriptevent ui:menu` — funciona en cualquier versión.
+- **Chat**: `.menu`, `.ui` o `!menu` — sólo si tu versión expone el evento de chat.
+
+> Cada método está protegido por separado: si una API no existe en tu versión,
+> las demás siguen funcionando y el pack se carga igualmente.
 
 El menú principal da acceso a:
 
