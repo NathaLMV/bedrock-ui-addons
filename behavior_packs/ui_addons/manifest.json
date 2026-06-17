@@ -1,0 +1,40 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "§bUI Addons §7- Custom UIs",
+    "description": "Crea y muestra UIs personalizadas dentro de Minecraft Bedrock.\n§7Custom UI framework + example menus (Script API).",
+    "uuid": "1bb9b95e-35a0-47f5-a854-6b80526a4523",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "da5914a8-5b12-466c-b4c8-4c8a899a2468",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "0b138ed0-03c0-41e6-88e2-179be4cf126c",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.13.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "1.2.0"
+    }
+  ],
+  "metadata": {
+    "authors": ["NathaLMV"],
+    "generated_with": {
+      "bedrock-ui-addons": ["1.0.0"]
+    }
+  }
+}
